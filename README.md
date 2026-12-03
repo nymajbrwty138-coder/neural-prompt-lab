@@ -1,38 +1,45 @@
 # Neural Prompt Lab
 
-A curated collection of high-quality prompts, system instructions, and reasoning patterns for advanced LLM workflows.
+A curated collection of **high-quality, battle-tested prompts** and patterns for advanced LLM workflows.
 
-Focused on clarity, reliability, and real-world usefulness — not just "prompt engineering theater".
+Focused on clarity, reliability, and real usefulness — not prompt theater.
+
+---
 
 ## Categories
-- **Reasoning** – structured thinking, chain-of-thought variants, self-critique
-- **Coding** – precise code generation, debugging, refactoring, architecture
-- **Agents** – tool-using agents, planning, multi-step execution
-- **Extraction** – structured data extraction and classification
-- **Writing** – technical writing, documentation, clear communication
 
-## Structure
-```
-neural-prompt-lab/
-├── reasoning/
-├── coding/
-├── agents/
-├── extraction/
-├── writing/
-└── system/
-```
+- **[reasoning/](./reasoning)** — Structured thinking & self-critique
+- **[coding/](./coding)** — Precise code generation & debugging
+- **[agents/](./agents)** — Tool-using agents & planning
+- **[extraction/](./extraction)** — Structured data extraction
+- **[writing/](./writing)** — Clear technical writing
+- **[system/](./system)** — Strong system prompts
+
+---
 
 ## Philosophy
-- Prefer short, high-signal prompts over long ones
+
+- Prefer short, high-signal prompts
 - Explicit constraints beat vague instructions
-- Test prompts against real tasks, not just demos
-- Version and document what actually works
+- Test prompts against real tasks
+- Document what actually works
+
+---
+
+## How to use
+
+1. Browse the folders
+2. Copy the prompt that fits your need
+3. Adapt the variables (marked with `{{ }}`)
+
+---
 
 ## Contributing
-Pull requests with well-tested prompts are welcome. Please include:
-- The prompt itself
-- Intended use case
-- Example input/output when possible
+
+Well-tested prompts with clear use cases are welcome.
+
+---
 
 ## License
+
 MIT
